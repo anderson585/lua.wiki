@@ -23,15 +23,15 @@ Sr# | Headings
 </body>
 </html>
 
-**## ## ## 1. What is Lua and Why Should You Care?**
+**1. What is Lua and Why Should You Care?**
 
 Have you ever marveled at the games that transport you to other worlds? Meet Lua, the unsung hero behind the scenes. Lua is a lightweight and fast scripting language that weaves the magic in various applications. Whether you're a budding programmer or a curious soul, Lua's simplicity and power make it a must-know language.
 
-**## 2. The Simplicity that Breeds Power**
+**2. The Simplicity that Breeds Power**
 
 Lua's charm lies in its simplicity. Imagine writing code that reads like a conversation. With Lua, you're not drowning in complex syntax – it's like speaking a language everyone understands. This simplicity doesn't hold it back; instead, it empowers you to accomplish incredible feats with minimal effort.
 
-## ## ## ## **## 3. Lua's Role in Game Development**
+**3. Lua's Role in Game Development**
 
 Ever wondered how game characters come to life? Lua plays a pivotal role in game development. It's the glue that binds different game components together. From controlling characters' behavior to creating in-game scenarios, Lua enables game designers to turn imagination into reality.
 
